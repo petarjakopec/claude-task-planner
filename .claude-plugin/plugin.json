@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "task-planner",
+  "description": "Plan-before-code workflow that asks PM-friendly clarifying questions, leverages official PM/engineering plugins, and produces a robot-readable PRD ready for downstream automation. Provides /task-planner:plan.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Petar Jakopec",
+    "email": "petar.jakopec0@gmail.com",
+    "url": "https://github.com/petarjakopec"
+  },
+  "homepage": "https://github.com/petarjakopec/claude-task-planner",
+  "repository": "https://github.com/petarjakopec/claude-task-planner",
+  "license": "MIT",
+  "keywords": [
+    "task-planner",
+    "prd",
+    "planning",
+    "specs",
+    "claude-code",
+    "feature-dev",
+    "product-management",
+    "vibe-coding"
+  ],
+  "dependencies": [
+    { "name": "product-management", "marketplace": "knowledge-work-plugins" },
+    { "name": "feature-dev", "marketplace": "claude-plugins-official" },
+    { "name": "engineering", "marketplace": "knowledge-work-plugins" }
+  ]
+}
